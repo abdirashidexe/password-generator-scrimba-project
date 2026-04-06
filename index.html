@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+      <link rel="stylesheet" crossorigin href="/password-generator-scrimba-project/assets/index-CqQmtiWj.css">
+    </head>
+    <body>
+        <div class="main-container">
+            <div class="top-half"> 
+                <h1>Generate a <span>random password</span></h1>
+                <p id="description-p">Never use an insecure password again.</p>
+                <label for="lengthInput">Enter character length (min: 15):</label>
+                <input id="user-length-input" type="number" min="15" name="lengthInput"/>
+                <p id="error-el"></p>
+                <div class="checkboxes">
+                    <div>
+                        <label for="numbers">Include Numbers?</label>
+                        <input type="checkbox" name="numbers" checked="on" id="numbers-checkbox"/>
+                    </div>
+                    <div>
+                        <label for="symbols">Include Symbols?</label>
+                        <input type="checkbox" name="symbols" checked="on" id="symbols-checkbox"/>
+                    </div>
+                </div>
+                <button class="btn" id="generate-btn">Generate passwords</button>
+            </div>
+            <hr align="left">
+            <div class="output-div">
+                <div class="outputs">
+                    <textarea id="left-output-el"></textarea>
+                </div>
+                <button id="copy-btn-left">Copy</button>
+                <div class="outputs">
+                    <textarea id="right-output-el"></textarea>
+                </div>
+                <button id="copy-btn-right">Copy</button>
+            </div>
+            <script src="index.js"></script>
+        </div>
+    </body>
+</html>
